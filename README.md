@@ -11,7 +11,7 @@
 
 >   "O sucesso é a soma de pequenos esforços repetidos dia após dia…"
 
-## 🛠️ Habilidades & Tecnologias
+## Habilidades & Tecnologias
 <div align="center">
 <table>
   <tr>
@@ -38,7 +38,7 @@
 </table>
 </div>
 
-## 🚀 Principais Áreas de Interesse
+## Principais Áreas de Interesse
 -   **Sistemas Embarcados & IoT:** Desenvolver a inteligência por trás dos dispositivos do dia a dia.
 -   **Desenvolvimento e Verificação de Hardware:** Criar e validar os blocos fundamentais da computação moderna.
 -   **High-Performance Computing (HPC):** Explorar os limites do processamento de alto desempenho.
